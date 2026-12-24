@@ -1,0 +1,202 @@
+/* ==========================================================================
+   BASE KAWAII ANIME — FONDO GINGHAM PASTEL & TIPOGRAFÍA RESPONSIVE
+   ========================================================================== */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.66;
+  background-color: #FFF2F6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: rgba(244, 163, 191, 0.28);
+}
+
+body.is-sheet-open {
+  overflow: hidden;
+}
+
+/* Capa fija del fondo gingham pastel (evita bugs de background-attachment:fixed en iOS/Android) */
+.gingham-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-color: #FFF2F6;
+  background-image:
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 204, 222, 0.34) 0,
+      rgba(255, 204, 222, 0.34) 22px,
+      transparent 22px,
+      transparent 44px
+    ),
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 204, 222, 0.34) 0,
+      rgba(255, 204, 222, 0.34) 22px,
+      transparent 22px,
+      transparent 44px
+    ),
+    radial-gradient(rgba(255, 252, 252, 0.9) 1.5px, transparent 1.7px);
+  background-size: 44px 44px, 44px 44px, 22px 22px;
+}
+
+/* Scrollbar kawaii sutil (PC) */
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-track { background: var(--pink-milk); }
+::-webkit-scrollbar-thumb {
+  background: var(--pink-candy);
+  border: 2px solid var(--pink-milk);
+  border-radius: 99px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0.5rem;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  padding: 0.45rem 0.9rem;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-pill);
+  z-index: 1200;
+}
+.skip-link:focus { left: 0.5rem; }
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1.24;
+  overflow-wrap: break-word;
+}
+
+p {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+p + p { margin-top: 0.78rem; }
+
+img, video, svg {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  touch-action: manipulation;
+}
+
+a {
+  color: var(--pink-berry);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+a:hover { color: var(--color-ink); }
+
+:focus-visible {
+  outline: 2px dashed var(--pink-berry);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection {
+  background: var(--pink-sakura);
+  color: var(--color-ink);
+}
+
+/* Utilidades tipográficas kawaii */
+.kawaii-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--pink-berry);
+  background: var(--pink-milk);
+  border: 1.5px dashed var(--pink-line);
+  border-radius: var(--radius-pill);
+  padding: 0.18rem 0.75rem;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--color-ink);
+  text-shadow: 0 2px 0 rgba(255, 220, 232, 0.75);
+}
+
+.hand-note {
+  font-family: var(--font-hand);
+  font-size: 1.26rem;
+  line-height: 1.25;
+  color: var(--pink-berry);
+}
+.hand-note--sm { font-size: 1.06rem; }
+.hand-note--ink { color: var(--color-ink); }
+
+.pixel-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-pixel);
+  font-size: 0.64rem;
+  letter-spacing: 0.04em;
+  color: var(--color-ink);
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-ribbon);
+  border-radius: var(--radius-pill);
+  padding: 0.16rem 0.56rem;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.noscript-notice {
+  position: relative;
+  z-index: 2;
+  max-width: 520px;
+  margin: 3rem auto;
+  padding: 1.5rem;
+  background: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

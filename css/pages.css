@@ -1,0 +1,2316 @@
+/* ==========================================================================
+   ESTILOS INDIVIDUALES DE LAS 25 PÁGINAS — ESTÉTICA KAWAII ANIME PASTEL
+   ========================================================================== */
+
+/* ---- PÁGINA 01: PORTADA ---- */
+.p01-cover {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(1.25rem, 3.2vw, 2.2rem);
+  align-items: center;
+}
+
+.p01-visual {
+  position: relative;
+  max-width: 285px;
+  width: 100%;
+  justify-self: center;
+}
+
+.p01-bubble {
+  position: absolute;
+  top: -22px;
+  left: -18px;
+  width: 82px;
+  z-index: 4;
+  transform: rotate(-6deg);
+  filter: drop-shadow(0 3px 6px rgba(201, 125, 150, 0.2));
+}
+
+.p01-visual__tape {
+  position: absolute;
+  top: -10px;
+  right: 18px;
+  width: 64px;
+  height: 20px;
+  background: rgba(255, 206, 224, 0.85);
+  border: 1px dashed rgba(201, 125, 150, 0.45);
+  border-radius: 3px;
+  transform: rotate(9deg);
+  z-index: 3;
+}
+
+.p01-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.p01-title {
+  font-size: var(--text-hero);
+  font-weight: 700;
+  line-height: 1.12;
+  color: var(--color-ink);
+  text-shadow: 0 3px 0 var(--pink-sakura);
+}
+
+.p01-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 1rem;
+  color: var(--color-ink);
+}
+
+.p01-actions {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin-top: 0.35rem;
+  flex-wrap: wrap;
+}
+
+.p01-bunny { width: 108px; }
+
+/* ---- PÁGINA 02: VIDEO ESPECIAL ---- */
+.p02-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* ---- PÁGINA 03: UNA CARTITA PARA TI ---- */
+.p03-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.p03-envelope {
+  position: relative;
+  width: 100%;
+  padding: 2.5rem 1.5rem 2rem;
+  background: var(--pink-milk);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  overflow: hidden;
+  transition: transform 220ms var(--ease-cute);
+}
+.p03-envelope:hover { transform: translateY(-3px); }
+
+.p03-envelope__flap {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 54%;
+  background: var(--pink-sakura);
+  clip-path: polygon(0 0, 50% 80%, 100% 0);
+  border-bottom: 2px solid var(--pink-ribbon);
+  pointer-events: none;
+}
+
+.p03-seal-img {
+  position: relative;
+  z-index: 2;
+  width: 56px;
+  margin: 0.4rem auto 0.65rem;
+  filter: drop-shadow(0 4px 6px rgba(201, 125, 150, 0.25));
+}
+
+.p03-letter {
+  position: relative;
+  background-color: #FFFDFD;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  padding: 2.6rem clamp(1.2rem, 3.2vw, 2rem) 1.5rem;
+  overflow: hidden;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    transparent 0,
+    transparent 30px,
+    rgba(244, 163, 191, 0.26) 30px,
+    rgba(244, 163, 191, 0.26) 31px
+  );
+  background-position: 0 2.5rem;
+}
+
+.p03-letter__lace {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 28px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.p03-letter__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+  margin-bottom: 1.2rem;
+}
+
+.p03-letter__body {
+  line-height: 1.94;
+}
+
+.p03-letter__foot {
+  margin-top: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ---- PÁGINA 04: UN REGALO PARA TI (CENTRADO EN PC Y CELULAR) ---- */
+.p04-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.p04-stage {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.p04-box-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.kawaii-gift {
+  position: relative;
+  width: 195px;
+  height: 195px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding-bottom: 6px;
+}
+
+.kawaii-gift__bow {
+  position: absolute;
+  top: 6px;
+  width: 112px;
+  z-index: 4;
+  transition: transform 420ms var(--ease-cute), opacity 320ms ease;
+}
+
+.kawaii-gift__lid {
+  position: relative;
+  z-index: 3;
+  width: 162px;
+  height: 34px;
+  background: var(--pink-sakura);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 10px;
+  box-shadow: 0 3px 0 rgba(217, 152, 174, 0.4);
+  transition: transform 460ms var(--ease-cute);
+}
+
+.kawaii-gift__lid::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 24px;
+  transform: translateX(-50%);
+  background: var(--pink-candy);
+  border-left: 1.5px solid var(--pink-ribbon);
+  border-right: 1.5px solid var(--pink-ribbon);
+}
+
+.kawaii-gift__base {
+  position: relative;
+  z-index: 2;
+  width: 146px;
+  height: 98px;
+  margin-top: -3px;
+  background: var(--color-paper);
+  background-image: radial-gradient(rgba(255, 206, 224, 0.65) 2px, transparent 2.2px);
+  background-size: 14px 14px;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 4px 4px 14px 14px;
+  box-shadow: var(--shadow-card);
+}
+
+.kawaii-gift__base::after {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 24px;
+  transform: translateX(-50%);
+  background: var(--pink-sakura);
+  border-left: 1.5px solid var(--pink-ribbon);
+  border-right: 1.5px solid var(--pink-ribbon);
+}
+
+.kawaii-gift.is-open .kawaii-gift__lid {
+  transform: translate(16px, -24px) rotate(12deg);
+}
+.kawaii-gift.is-open .kawaii-gift__bow {
+  transform: translate(14px, -32px) rotate(10deg) scale(0.92);
+}
+
+.p04-reveal {
+  width: 100%;
+  max-width: 460px;
+  text-align: center;
+  animation: cuteFadeIn 380ms var(--ease-cute) both;
+}
+
+.p04-reveal__head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+/* ---- PÁGINA 05: NUESTRO PEQUEÑO ÁLBUM (ADAPTADO A 2 VERTICALES + 2 HORIZONTALES) ---- */
+.p05-wrap {
+  width: 100%;
+}
+
+.p05-album {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.p05-row-portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem 1.5rem;
+  align-items: center;
+  max-width: 590px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.p05-item {
+  position: relative;
+}
+
+.p05-item--1 .photo-piece--polaroid {
+  padding: 0.55rem 0.55rem 1.05rem;
+}
+
+.p05-row-wide {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.p05-corner-bow {
+  position: absolute;
+  top: -16px;
+  left: -10px;
+  width: 58px;
+  z-index: 4;
+  transform: rotate(-10deg);
+}
+
+@media (max-width: 600px) {
+  .p05-row-portraits {
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+  .p05-corner-bow {
+    width: 46px;
+    top: -12px;
+    left: -4px;
+  }
+}
+
+/* ---- PÁGINA 06: DIEZ COSAS QUE APRECIO DE TI ---- */
+.p06-head-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+}
+
+.p06-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.65rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.p06-item {
+  width: 100%;
+  padding: 0.72rem 0.85rem;
+  background: var(--pink-milk);
+  border: 1.6px solid var(--pink-line);
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.65rem;
+  align-items: center;
+  text-align: left;
+  transition: background-color 200ms ease, transform 200ms var(--ease-cute);
+}
+.p06-item:hover {
+  background: var(--color-paper);
+  border-color: var(--pink-ribbon);
+  transform: translateY(-1px);
+}
+.p06-item[aria-expanded="true"] {
+  background: var(--color-paper);
+  border-color: var(--pink-ribbon);
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.5);
+}
+
+.p06-item__num {
+  font-family: var(--font-pixel);
+  font-size: 0.62rem;
+  color: var(--pink-berry);
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-line);
+  border-radius: 99px;
+  padding: 0.18rem 0.45rem;
+}
+.p06-item__veil {
+  font-family: var(--font-hand);
+  font-size: 1.08rem;
+  color: var(--color-ink-soft);
+}
+.p06-item__text {
+  font-size: 0.9rem;
+  color: var(--color-ink);
+  animation: cuteFadeIn 300ms var(--ease-cute) both;
+}
+.p06-li--final {
+  grid-column: 1 / -1;
+}
+.p06-item--final {
+  border-style: dashed;
+  border-color: var(--pink-ribbon);
+}
+.p06-item--final[aria-expanded="true"] {
+  background: var(--pink-sakura);
+  border-style: solid;
+  font-weight: 700;
+}
+
+/* ---- PÁGINA 07: LÍNEA DEL TIEMPO + CARRUSEL 2-EN-1 DE BANNERS ---- */
+.p07-wrap {
+  width: 100%;
+}
+
+.p07-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.45rem;
+  padding-left: 1.35rem;
+  border-left: 2.5px dashed var(--pink-ribbon);
+  max-width: 620px;
+}
+
+.p07-entry {
+  position: relative;
+}
+
+.p07-entry::before {
+  content: "•";
+  position: absolute;
+  left: -2.02rem;
+  top: 0.95rem;
+  width: 22px;
+  height: 22px;
+  background: var(--color-paper);
+  border: 1.8px solid var(--pink-ribbon);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  color: var(--pink-berry);
+  box-shadow: 0 2px 0 rgba(244, 184, 206, 0.55);
+}
+
+.p07-entry__card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  padding: clamp(0.95rem, 2.5vw, 1.35rem);
+}
+
+.p07-entry__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.p07-entry__date {
+  background: var(--color-paper);
+}
+
+.p07-entry__title {
+  font-size: clamp(1rem, 2.2vw, 1.14rem);
+  line-height: 1.32;
+}
+
+.p07-entry__comment {
+  font-size: 0.9rem;
+  color: var(--color-ink-muted);
+}
+
+.p07-media {
+  width: 100%;
+}
+
+.p07-media .photo-piece {
+  max-width: 100%;
+}
+
+/* Carrusel kawaii 2-en-1 para los banners del recuerdo 3 */
+.p07-carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.p07-carousel__frame {
+  position: relative;
+  background: var(--color-paper);
+  padding: 0.55rem;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 14px;
+  box-shadow: var(--shadow-polaroid);
+  display: flex;
+  align-items: center;
+}
+
+.p07-carousel__bow {
+  position: absolute;
+  top: -15px;
+  right: 14px;
+  width: 54px;
+  z-index: 4;
+  transform: rotate(7deg);
+}
+
+.p07-carousel__viewport {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 9px;
+  overflow: hidden;
+  background: var(--pink-milk);
+  cursor: zoom-in;
+}
+
+.p07-carousel__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.p07-carousel__img.is-pop {
+  animation: cuteFadeIn 260ms var(--ease-cute) both;
+}
+
+.p07-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 252, 252, 0.94);
+  border: 2px solid var(--pink-ribbon);
+  box-shadow: 0 3px 0 rgba(217, 152, 174, 0.65);
+  color: var(--color-ink);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 160ms var(--ease-cute), background-color 160ms ease;
+}
+
+.p07-arrow--prev { left: -12px; }
+.p07-arrow--next { right: -12px; }
+
+@media (hover: hover) {
+  .p07-arrow:hover {
+    background: var(--pink-sakura);
+    transform: translateY(-50%) scale(1.06);
+  }
+}
+
+.p07-arrow:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+.p07-carousel__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  padding: 0 0.25rem;
+  flex-wrap: wrap;
+}
+
+.p07-carousel__dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.p07-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-paper);
+  border: 1.6px solid var(--pink-ribbon);
+  padding: 0;
+  transition: transform 180ms ease, background-color 180ms ease;
+}
+
+.p07-dot.is-active {
+  background: var(--pink-ribbon);
+  transform: scale(1.2);
+}
+
+@media (max-width: 680px) {
+  .p07-timeline {
+    margin-left: 0.3rem;
+    padding-left: 1.15rem;
+  }
+  .p07-entry::before {
+    left: -1.82rem;
+  }
+  .p07-arrow {
+    width: 36px;
+    height: 36px;
+  }
+  .p07-arrow--prev { left: 6px; }
+  .p07-arrow--next { right: 6px; }
+  .p07-carousel__bow {
+    width: 44px;
+    top: -12px;
+    right: 10px;
+  }
+}
+
+/* ---- PÁGINA 08: UN RAMO PARA TI (2 FLORES + LECTURA CÓMODA) ---- */
+.p08-wrap {
+  width: 100%;
+}
+
+.p08-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.p08-bouquet-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.4rem;
+  padding: 1rem 1.3rem;
+  flex-wrap: wrap;
+}
+
+.p08-bouquet-art {
+  position: relative;
+  width: 148px;
+  height: 148px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.p08-bouquet-doily {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.78;
+}
+
+.p08-bouquet-img {
+  position: relative;
+  z-index: 1;
+  width: 112px;
+  filter: drop-shadow(0 5px 10px rgba(201, 125, 150, 0.22));
+}
+
+.p08-bouquet-controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.p08-charms {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem;
+}
+
+.flower-charm {
+  padding: 0.45rem 1.1rem;
+  min-height: 42px;
+  border-radius: var(--radius-pill);
+  background: var(--color-paper);
+  border: 1.8px solid var(--pink-line);
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.55);
+  transition: transform 180ms var(--ease-cute), background-color 180ms ease;
+}
+
+@media (hover: hover) {
+  .flower-charm:hover {
+    transform: translateY(-2px);
+    border-color: var(--pink-ribbon);
+  }
+}
+
+.flower-charm.is-active {
+  background: var(--pink-sakura);
+  border-color: var(--pink-ribbon);
+}
+
+.flower-charm.is-read::after {
+  content: " ✓";
+  color: var(--pink-berry);
+}
+
+.p08-letter-card {
+  min-height: 150px;
+  padding: clamp(1.2rem, 3vw, 1.85rem);
+}
+
+.p08-letter-card__empty {
+  min-height: 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.p08-letter-card__content.is-pop {
+  animation: cuteFadeIn 320ms var(--ease-cute) both;
+}
+
+.p08-letter-card__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.95rem;
+  border-bottom: 1.5px dashed var(--pink-line);
+}
+
+.p08-letter-card__bow {
+  width: 54px;
+}
+
+.p08-letter-card__body {
+  font-size: 0.96rem;
+  line-height: 1.78;
+  color: var(--color-ink);
+  text-align: left;
+}
+
+.p08-letter-card__body p + p {
+  margin-top: 0.95rem;
+}
+
+.p08-letter-card__closing {
+  margin-top: 1.25rem;
+  padding-top: 0.8rem;
+  border-top: 1.5px dashed var(--pink-line);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.15rem;
+  text-align: right;
+}
+
+.p08-letter-card__closing p {
+  margin: 0;
+  font-size: 1.32rem;
+}
+
+@media (max-width: 520px) {
+  .p08-bouquet-art {
+    width: 124px;
+    height: 124px;
+  }
+  .p08-bouquet-img {
+    width: 94px;
+  }
+  .p08-letter-card__body {
+    font-size: 0.94rem;
+    line-height: 1.74;
+  }
+}
+
+/* ---- PÁGINA 09: SI TE TUVIERA QUE DESCRIBIR EN PALABRAS ---- */
+.p09-wrap {
+  width: 100%;
+}
+
+.p09-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.p09-jar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.kawaii-jar-btn {
+  position: relative;
+  width: 168px;
+  height: 196px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  transition: transform 240ms var(--ease-cute);
+}
+@media (hover: hover) {
+  .kawaii-jar-btn:hover { transform: translateY(-4px) rotate(-1.5deg); }
+}
+
+.kawaii-jar__lid {
+  width: 82px;
+  height: 22px;
+  background: var(--pink-sakura);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 10px 10px 4px 4px;
+}
+
+.kawaii-jar__bow {
+  position: absolute;
+  top: 22px;
+  width: 74px;
+  z-index: 4;
+}
+
+.kawaii-jar__glass {
+  position: relative;
+  width: 140px;
+  height: 146px;
+  margin-top: 2px;
+  background: rgba(255, 252, 252, 0.88);
+  border: 2.2px solid var(--pink-ribbon);
+  border-radius: 30px 30px 26px 26px;
+  box-shadow: inset 8px 0 0 rgba(255, 220, 232, 0.45), var(--shadow-card);
+  overflow: hidden;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-end;
+  justify-content: center;
+  gap: 6px;
+  padding: 12px 10px;
+}
+
+.jar-slip-mini {
+  width: 34px;
+  height: 18px;
+  border-radius: 5px;
+  border: 1.4px solid var(--pink-ribbon);
+  background: var(--pink-milk);
+  transition: opacity 280ms ease, transform 280ms var(--ease-cute);
+}
+.jar-slip-mini:nth-child(2n) { background: var(--pink-sakura); transform: rotate(9deg); }
+.jar-slip-mini:nth-child(3n) { background: var(--color-lavender); transform: rotate(-11deg); }
+.jar-slip-mini.is-drawn {
+  opacity: 0.16;
+  transform: translateY(-10px) scale(0.82);
+}
+
+.p09-slip-card {
+  position: relative;
+  min-height: 205px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+.p09-slip-bubble {
+  position: absolute;
+  top: -20px;
+  right: 12px;
+  width: 58px;
+}
+
+.p09-prompt {
+  font-size: 1.28rem;
+  text-align: center;
+  padding: 0.65rem 0;
+}
+
+.p09-word {
+  margin: 0.35rem 0;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 4.2vw, 2.35rem);
+  font-weight: 700;
+  color: var(--color-ink);
+  text-shadow: 0 3px 0 var(--pink-sakura);
+  line-height: 1.2;
+}
+
+.p09-word.is-pop {
+  animation: cuteFadeIn 280ms var(--ease-cute) both;
+}
+
+.p09-collected {
+  margin-top: 0.35rem;
+  padding-top: 0.7rem;
+  border-top: 1.5px dashed var(--pink-line);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.p09-tag {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  background: var(--pink-milk);
+  border: 1.4px solid var(--pink-line);
+  border-radius: var(--radius-pill);
+  padding: 0.16rem 0.62rem;
+}
+
+/* ---- PÁGINA 10: FELIZ CUMPLEAÑOS (PASTEL REAL DE PINK.ZIP + VELITAS) ---- */
+.p10-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 1rem;
+}
+
+.p10-cake-stage {
+  position: relative;
+  width: 240px;
+  padding-top: 46px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.p10-candles-row {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  gap: 14px;
+  z-index: 3;
+}
+
+.kawaii-candle {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 3px 0;
+}
+
+.kawaii-candle__flame {
+  width: 12px;
+  height: 18px;
+  border-radius: 50% 50% 45% 45%;
+  background: radial-gradient(circle at 50% 65%, #FFF8D6 20%, #FFC97C 68%, #F49BB4 100%);
+  box-shadow: 0 0 10px rgba(255, 200, 128, 0.85);
+  animation: kawaiiFlicker 1.9s ease-in-out infinite;
+  transition: opacity 280ms ease, transform 280ms ease;
+}
+
+.kawaii-candle.is-out .kawaii-candle__flame {
+  opacity: 0;
+  transform: scale(0.2);
+  animation: none;
+}
+
+.kawaii-candle__stick {
+  width: 11px;
+  height: 36px;
+  margin-top: 2px;
+  border-radius: 4px;
+  background: repeating-linear-gradient(
+    -35deg,
+    #FFFCFC 0 4px,
+    #F9B8CE 4px 8px
+  );
+  border: 1.5px solid var(--pink-berry);
+}
+
+.p10-cake-img {
+  width: 215px;
+  height: auto;
+  filter: drop-shadow(0 8px 14px rgba(201, 125, 150, 0.22));
+}
+
+.p10-wish-card {
+  width: 100%;
+  max-width: 580px;
+  text-align: left;
+  padding: clamp(1.15rem, 3vw, 1.75rem);
+  animation: cuteFadeIn 360ms var(--ease-cute) both;
+}
+
+.p10-wish-card__title {
+  font-size: 1.24rem;
+  text-align: center;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.6rem;
+  border-bottom: 1.5px dashed var(--pink-line);
+}
+
+.p10-wish-card__body {
+  font-size: 0.96rem;
+  line-height: 1.78;
+  color: var(--color-ink);
+}
+
+.p10-wish-card__body p + p {
+  margin-top: 0.9rem;
+}
+
+@keyframes kawaiiFlicker {
+  0%, 100% { transform: scaleY(1) rotate(-2deg); }
+  50% { transform: scaleY(1.1) rotate(2deg); }
+}
+
+/* ---- PÁGINA 11: ¿CUÁNTO NOS CONOCEMOS? ---- */
+.p11-booklet {
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.p11-hearts {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.75rem;
+  font-size: 1rem;
+  color: var(--pink-line);
+}
+.p11-hearts .is-done { color: var(--pink-ribbon); }
+.p11-hearts .is-current { color: var(--pink-berry); }
+
+.p11-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  margin-top: 1rem;
+}
+
+.p11-option {
+  width: 100%;
+  text-align: left;
+  padding: 0.7rem 1rem;
+  border-radius: var(--radius-pill);
+  background: var(--pink-milk);
+  border: 1.8px solid var(--pink-line);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  transition: transform 180ms var(--ease-cute), background-color 180ms ease;
+}
+.p11-option:hover:not(:disabled) {
+  background: var(--pink-sakura);
+  border-color: var(--pink-ribbon);
+  transform: translateX(3px);
+}
+.p11-option.is-correct {
+  background: var(--pink-sakura);
+  border-color: var(--pink-berry);
+  font-weight: 700;
+}
+.p11-option.is-wrong {
+  opacity: 0.58;
+  border-style: dashed;
+}
+
+.p11-feedback {
+  margin-top: 1rem;
+  padding-top: 0.85rem;
+  border-top: 1.5px dashed var(--pink-line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  flex-wrap: wrap;
+}
+
+/* ---- PÁGINA 12: RULETA DE SORPRESAS (PREMIOS EN IMAGEN) ---- */
+.p12-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  gap: 1.4rem;
+  align-items: center;
+}
+
+.p12-wheel-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.p12-wheel-stage {
+  position: relative;
+  width: min(290px, 78vw);
+  aspect-ratio: 1 / 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.p12-doily {
+  position: absolute;
+  inset: -12px;
+  width: calc(100% + 24px);
+  height: calc(100% + 24px);
+  object-fit: contain;
+  opacity: 0.72;
+  pointer-events: none;
+}
+
+.p12-pointer {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 24px;
+  z-index: 4;
+}
+
+.p12-wheel-svg {
+  position: relative;
+  z-index: 2;
+  width: 88%;
+  height: 88%;
+  border-radius: 50%;
+  box-shadow: var(--shadow-card);
+  transition: transform 3.8s cubic-bezier(0.16, 0.88, 0.24, 1);
+}
+
+.p12-hub-heart {
+  position: absolute;
+  width: 44px;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.p12-prize-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.55rem;
+}
+
+.p12-prize-title {
+  font-size: 1.24rem;
+  margin: 0;
+}
+
+.p12-prize-empty {
+  font-size: 0.92rem;
+  color: var(--color-ink-muted);
+}
+
+.p12-prize-figure {
+  margin: 0.25rem 0 0;
+  width: 100%;
+  background: var(--pink-milk);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 12px;
+  padding: 0.45rem;
+  box-shadow: var(--shadow-polaroid);
+  cursor: zoom-in;
+}
+
+.p12-prize-figure.is-pop {
+  animation: cuteFadeIn 320ms var(--ease-cute) both;
+}
+
+.p12-prize-img {
+  width: 100%;
+  max-height: 260px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #1B1519;
+  display: block;
+}
+
+.p12-prize-zoom-hint {
+  margin-top: 0.35rem;
+  text-align: center;
+}
+
+.p12-history {
+  width: 100%;
+  margin-top: 0.45rem;
+  padding-top: 0.7rem;
+  border-top: 1.5px dashed var(--pink-line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.p12-chip {
+  padding: 0.22rem 0.65rem;
+  min-height: 32px;
+  border-radius: var(--radius-pill);
+  background: var(--pink-milk);
+  border: 1.5px solid var(--pink-line);
+  font-family: var(--font-display);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.p12-chip.is-active {
+  background: var(--pink-sakura);
+  border-color: var(--pink-ribbon);
+}
+
+/* ---- PÁGINA 13: TRES PEQUEÑAS SORPRESAS ---- */
+.p13-triptych {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.p13-parcel {
+  padding: 1.25rem 0.95rem;
+  background: var(--color-paper);
+  border: 2px solid var(--pink-line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.65rem;
+  min-height: 220px;
+  transition: transform 240ms var(--ease-cute), border-color 240ms ease;
+}
+.p13-parcel:nth-child(2) { background: var(--pink-milk); }
+.p13-parcel:nth-child(3) { background: var(--color-lavender); }
+.p13-parcel:hover { transform: translateY(-3px); border-color: var(--pink-ribbon); }
+.p13-parcel.is-open {
+  justify-content: flex-start;
+  text-align: left;
+  align-items: flex-start;
+  border-color: var(--pink-ribbon);
+}
+.p13-parcel__art { width: 72px; height: auto; }
+
+/* ---- PÁGINA 14: UN ROMPECABEZAS ---- */
+.p14-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.p14-board-frame {
+  background: var(--pink-milk);
+  padding: 0.65rem;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+.p14-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+  aspect-ratio: 1 / 1;
+  background: var(--pink-sakura);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: gap 360ms ease;
+}
+.p14-grid.is-solved { gap: 0; }
+
+.p14-tile {
+  width: 100%;
+  height: 100%;
+  background-size: 300% 300%;
+  background-repeat: no-repeat;
+  border: 1px solid rgba(255, 252, 252, 0.7);
+  padding: 0;
+  transition: transform 180ms ease;
+}
+.p14-tile.is-selected {
+  outline: 3px solid var(--pink-berry);
+  outline-offset: -3px;
+  transform: scale(0.95);
+  z-index: 2;
+}
+.p14-grid.is-solved .p14-tile { border-color: transparent; cursor: default; }
+
+.p14-controls {
+  display: flex;
+  gap: 0.55rem;
+  flex-wrap: wrap;
+  margin-top: 0.75rem;
+}
+
+.p14-preview {
+  margin-top: 0.85rem;
+  width: 112px;
+  aspect-ratio: 1 / 1;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 10px;
+}
+
+/* ---- PÁGINA 15: GALLETITAS DE LA SUERTE ---- */
+.p15-tray {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+.cookie-btn {
+  width: 108px;
+  padding: 0.65rem 0.45rem;
+  background: var(--pink-milk);
+  border: 1.8px solid var(--pink-line);
+  border-radius: var(--radius-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.45);
+  transition: transform 220ms var(--ease-cute);
+}
+.cookie-btn:hover { transform: translateY(-3px); border-color: var(--pink-ribbon); }
+.cookie-btn.is-cracked { opacity: 0.75; background: var(--color-paper); }
+
+.p15-strip {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  border-left: 8px solid var(--pink-sakura);
+  border-right: 8px solid var(--pink-sakura);
+}
+
+/* ---- PÁGINA 16: NUESTRA PLAYLIST ---- */
+.p16-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.p16-player-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.p16-cover-wrap {
+  width: min(210px, 100%);
+  aspect-ratio: 1 / 1;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 2px solid var(--pink-ribbon);
+  box-shadow: var(--shadow-polaroid);
+  background: var(--pink-milk);
+}
+
+.p16-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.p16-now-title {
+  margin-top: 0.72rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--color-ink);
+  line-height: 1.25;
+}
+
+.p16-now-artist {
+  margin-top: 0.15rem;
+  font-size: 0.84rem;
+  color: var(--pink-berry);
+}
+
+.p16-audio {
+  width: 100%;
+  height: 38px;
+  margin-top: 0.7rem;
+}
+
+.p16-spotify-btn {
+  width: 100%;
+  max-width: 210px;
+}
+
+.p16-player-card.is-active .p16-spin-heart {
+  animation: kawaiiPulse 1.4s ease-in-out infinite;
+}
+@keyframes kawaiiPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+
+.p16-tracklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.p16-track {
+  padding: 0.62rem 0.78rem;
+  background: var(--pink-milk);
+  border: 1.6px solid var(--pink-line);
+  border-radius: 14px;
+  display: grid;
+  grid-template-columns: auto 48px minmax(0, 1fr) auto;
+  gap: 0.62rem;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 200ms ease, border-color 200ms ease, transform 180ms var(--ease-cute);
+}
+
+.p16-track:hover,
+.p16-track.is-selected {
+  background: var(--color-paper);
+  border-color: var(--pink-ribbon);
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.55);
+}
+
+.p16-track__thumb {
+  width: 48px;
+  height: 48px;
+  border-radius: 9px;
+  object-fit: cover;
+  border: 1.5px solid var(--pink-line);
+  background: var(--color-paper);
+}
+
+.p16-track__info {
+  min-width: 0;
+}
+
+.p16-track__title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.25;
+}
+
+.p16-track__artist {
+  font-size: 0.8rem;
+  color: var(--color-ink-muted);
+  margin-top: 0.1rem;
+}
+
+.p16-track__note {
+  font-family: var(--font-hand);
+  font-size: 1.04rem;
+  color: var(--pink-berry);
+}
+
+.p16-track__link {
+  font-family: var(--font-display);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.32rem 0.72rem;
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-ribbon);
+  border-radius: var(--radius-pill);
+  text-decoration: none;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+.p16-track__link:hover {
+  background: var(--pink-sakura);
+}
+
+/* ---- PÁGINA 17: FOTOGRAFÍAS ESPECIALES ---- */
+.p17-gallery {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 1.3rem;
+  align-items: center;
+}
+.p17-right-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+.p17-duo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+/* ---- PÁGINA 18: UN CIELO PARA TI ---- */
+.p18-sky {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 210px;
+  background-color: var(--pink-night);
+  background-image:
+    radial-gradient(circle at 24% 30%, rgba(244, 163, 191, 0.24), transparent 46%),
+    radial-gradient(circle at 78% 68%, rgba(234, 227, 236, 0.2), transparent 48%);
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--pink-ribbon);
+}
+
+.p18-sky svg { width: 100%; height: 100%; }
+
+.sky-star {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 220ms var(--ease-cute);
+}
+.sky-star:hover, .sky-star:focus-visible { transform: scale(1.28); outline: none; }
+.sky-star.is-active path { fill: #FFF5F8; filter: drop-shadow(0 0 6px #FFDCE8); }
+
+.p18-caption {
+  margin-top: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* ---- PÁGINA 19: COSAS QUE NUNCA TE DIJE ---- */
+.p19-spread {
+  display: grid;
+  grid-template-columns: minmax(0, 190px) minmax(0, 1fr);
+  gap: 1.4rem;
+  align-items: start;
+}
+
+.p19-margin {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+}
+
+.p19-chibi {
+  width: 118px;
+  filter: drop-shadow(0 4px 8px rgba(169, 121, 131, 0.16));
+}
+
+.p19-bubble {
+  background: var(--pink-milk);
+  border: 1.8px solid var(--pink-ribbon);
+  border-radius: 16px;
+  padding: 0.6rem 0.85rem;
+}
+
+/* ---- PÁGINA 20: PARA EL FUTURO (3 DESEOS LIMPIOS SIN BOTÓN DE CORAZÓN) ---- */
+.p20-wrap {
+  width: 100%;
+}
+
+.p20-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.95rem;
+  max-width: 660px;
+  margin: 0.5rem auto 0;
+}
+
+.p20-wish {
+  background: var(--color-paper);
+  border: 1.8px solid var(--pink-line);
+  border-radius: var(--radius-md);
+  padding: 1.15rem 1.05rem;
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.48);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.6rem;
+  text-align: left;
+}
+.p20-wish:nth-child(2n) { background: var(--pink-milk); }
+
+.p20-wish__text {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--color-ink);
+}
+
+.p14-solved-msg {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--color-ink);
+}
+
+@media (max-width: 640px) {
+  .p20-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- PÁGINA 21: CUPONES DE AMISTAD ---- */
+.p21-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.95rem;
+}
+
+.coupon {
+  background: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  display: grid;
+  grid-template-columns: 1fr auto;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+.coupon__body { padding: 0.9rem 1rem; }
+.coupon__stub {
+  border-left: 2px dashed var(--pink-ribbon);
+  padding: 0.8rem 0.75rem;
+  background: var(--pink-milk);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-width: 96px;
+}
+.coupon__stamp {
+  font-family: var(--font-pixel);
+  font-size: 0.58rem;
+  color: var(--pink-berry);
+  border: 1.8px solid var(--pink-berry);
+  padding: 0.22rem 0.42rem;
+  border-radius: 6px;
+  transform: rotate(-7deg);
+  background: var(--color-paper);
+}
+.coupon.is-redeemed .coupon__body { opacity: 0.68; }
+
+/* ---- PÁGINA 22: UN ABRAZO DIGITAL ---- */
+.p22-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.9rem;
+}
+
+.hug-stage {
+  position: relative;
+  width: 210px;
+  height: 210px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hug-doily {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.85;
+  transition: transform 620ms var(--ease-cute);
+}
+
+.hug-stage.is-hugging .hug-doily {
+  transform: scale(1.1) rotate(8deg);
+}
+
+.hug-core-btn {
+  position: relative;
+  z-index: 2;
+  width: 136px;
+  height: 136px;
+  border-radius: 50%;
+  background: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  padding: 0.5rem;
+  transition: transform 340ms var(--ease-cute), background-color 340ms ease;
+}
+.hug-stage.is-hugging .hug-core-btn {
+  transform: scale(0.93);
+  background: var(--pink-sakura);
+}
+
+/* ---- PÁGINA 23: UNA NAVIDAD EN MINIATURA ---- */
+.p23-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.p23-globe {
+  background: var(--pink-milk);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-lg);
+  padding: 0.8rem;
+  box-shadow: var(--shadow-card);
+}
+
+.p23-scene-svg {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  background: #FDEBF1;
+  border: 1.5px solid var(--pink-line);
+}
+
+.ornament-btn {
+  cursor: pointer;
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 200ms ease;
+}
+.ornament-btn:hover { transform: scale(1.24); }
+.ornament-btn.is-lit circle.orn-core { fill: #F48FB1; stroke: #665157; }
+
+.cottage-window { cursor: pointer; transition: fill 320ms ease; }
+.cottage-window.is-warm { fill: #FFE8B5; }
+
+.snow-dot { opacity: 0; transition: opacity 380ms ease; }
+.p23-globe.is-snowing .snow-dot {
+  opacity: 0.92;
+  animation: quietDrift 5s ease-in-out infinite;
+}
+@keyframes quietDrift {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+/* ---- PÁGINA 24: EL ÚLTIMO REGALO ---- */
+.p24-wrap {
+  max-width: 540px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+}
+
+.p24-steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 1rem;
+}
+
+.p24-step-pill {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.22rem 0.68rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px dashed var(--pink-line);
+  color: var(--color-ink-muted);
+  background: var(--color-paper);
+}
+.p24-step-pill.is-done {
+  background: var(--pink-sakura);
+  border-style: solid;
+  border-color: var(--pink-ribbon);
+  color: var(--color-ink);
+}
+
+/* ---- PÁGINA 25: HASTA PRONTO ---- */
+.p25-closing {
+  max-width: 560px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.p25-foot {
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 2px dashed var(--pink-line);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.p25-bunny { width: 102px; }
+
+/* ---- RESPONSIVE MÓVIL ---- */
+@media (max-width: 680px) {
+  .p01-cover,
+  .p06-list,
+  .p09-layout,
+  .p12-layout,
+  .p13-triptych,
+  .p14-layout,
+  .p16-layout,
+  .p17-gallery,
+  .p19-spread,
+  .p21-list,
+  .p23-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .p01-visual { max-width: 245px; }
+  .p01-bubble { width: 66px; top: -14px; left: -10px; }
+  .p14-board-frame { max-width: 290px; width: 100%; margin: 0 auto; }
+  .p17-duo { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 460px) {
+  .coupon { grid-template-columns: 1fr; }
+  .coupon__stub {
+    border-left: none;
+    border-top: 2px dashed var(--pink-ribbon);
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+
+/* ==========================================================================
+   PULIDO RESPONSIVE CELULAR & PC (25 PÁGINAS)
+   ========================================================================== */
+
+/* Pág. 01 Portada: centrado impecable y sin desborde lateral en celular */
+@media (max-width: 680px) {
+  .p01-cover {
+    gap: 1.15rem;
+  }
+  .p01-visual {
+    max-width: 230px;
+  }
+  .p01-bubble {
+    width: 62px;
+    top: -12px;
+    left: -4px;
+  }
+  .p01-copy {
+    align-items: center;
+    text-align: center;
+  }
+  .p01-actions {
+    justify-content: center;
+    align-items: center;
+    gap: 0.9rem;
+  }
+  .p01-bunny {
+    width: 96px;
+  }
+}
+
+/* Pág. 03 Cartita: alineación de renglones cómoda en móvil */
+@media (max-width: 480px) {
+  .p03-envelope {
+    padding: 2.1rem 1rem 1.6rem;
+  }
+  .p03-letter {
+    padding: 2.35rem 1rem 1.3rem;
+    background-size: 100% 30px;
+  }
+}
+
+/* Pág. 06 & 07 & 08: objetivos táctiles cómodos y márgenes seguros */
+@media (max-width: 680px) {
+  .p06-item {
+    min-height: 48px;
+    padding: 0.78rem 0.9rem;
+  }
+  .flower-charm {
+    min-height: 40px;
+    padding: 0.42rem 0.88rem;
+  }
+}
+
+/* Pág. 09 Frasquito: burbuja contenida en móvil */
+@media (max-width: 680px) {
+  .p09-slip-bubble {
+    width: 48px;
+    top: -16px;
+    right: 8px;
+  }
+}
+
+/* Pág. 10 Cumpleaños: velitas fáciles de tocar con el pulgar */
+.kawaii-candle {
+  min-width: 32px;
+  padding: 6px 4px 0;
+}
+@media (max-width: 400px) {
+  .p10-cake-stage {
+    width: 210px;
+  }
+  .p10-cake-img {
+    width: 190px;
+  }
+  .p10-candles-row {
+    gap: 8px;
+  }
+}
+
+/* Pág. 11 Quiz: botones de respuesta cómodos en táctil */
+.p11-option {
+  min-height: 46px;
+}
+
+/* Pág. 12 Ruleta: padding seguro para que la blonda nunca desborde a los lados */
+.p12-wheel-col {
+  padding-top: 10px;
+}
+@media (max-width: 480px) {
+  .p12-wheel-stage {
+    width: min(252px, 74vw);
+  }
+}
+
+/* Pág. 13 Tres sorpresas: altura compacta cuando se apilan en celular */
+@media (max-width: 680px) {
+  .p13-parcel {
+    min-height: 150px;
+    padding: 1rem;
+  }
+  .p13-parcel__art {
+    width: 60px;
+  }
+}
+
+/* Pág. 14 Rompecabezas: sin zoom accidental al tocar rápido en móvil */
+.p14-tile {
+  touch-action: manipulation;
+}
+
+/* Pág. 15 Galletitas: rejilla ordenada en móviles pequeños */
+@media (max-width: 480px) {
+  .p15-tray {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .cookie-btn {
+    width: 100%;
+    padding: 0.55rem 0.3rem;
+  }
+}
+
+/* Pág. 16 Playlist: filas cómodas con portada en celulares angostos */
+@media (max-width: 520px) {
+  .p16-track {
+    grid-template-columns: 46px minmax(0, 1fr) auto;
+    gap: 0.5rem 0.6rem;
+  }
+  .p16-track__num {
+    display: none;
+  }
+  .p16-track__thumb {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* Pág. 18 Cielo: proporción más alta en celular para tocar estrellas con facilidad */
+@media (max-width: 600px) {
+  .p18-sky {
+    aspect-ratio: 4 / 3;
+    min-height: 230px;
+  }
+}
+
+/* Pág. 19 Cosas que nunca te dije: cabecera centrada en móvil */
+@media (max-width: 680px) {
+  .p19-chibi {
+    width: 96px;
+  }
+}
+
+/* Pág. 20 Para el futuro: 1 columna en móviles muy angostos */
+@media (max-width: 420px) {
+  .p20-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Pág. 21 Cupones: cambio limpio a vertical bajo 520px */
+@media (max-width: 520px) {
+  .coupon { grid-template-columns: 1fr; }
+  .coupon__stub {
+    border-left: none;
+    border-top: 2px dashed var(--pink-ribbon);
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0.65rem 1rem;
+  }
+}
+
+/* Pág. 22 Abrazo digital: toque instantáneo sin retardo */
+.hug-core-btn {
+  touch-action: manipulation;
+}
+
+
+/* ---- MODAL CUTRE / SHITPOST DE PÁGINA 04 (CERO TRANSICIONES, ESTILO MS PAINT ROSITA) ---- */
+.paint-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 650;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem;
+}
+
+.paint-modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(40, 20, 30, 0.55);
+}
+
+.paint-modal__window {
+  position: relative;
+  z-index: 1;
+  width: min(620px, 96vw);
+  max-height: 92dvh;
+  background: #FFF9FB;
+  border: 3px solid #E882A8;
+  border-radius: 0;
+  box-shadow: 6px 6px 0 #F7B8D0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: "Comic Sans MS", "Chalkboard SE", Arial, sans-serif;
+}
+
+.paint-modal__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.32rem 0.55rem;
+  background: #F9B8CE;
+  border-bottom: 2px solid #E882A8;
+  color: #3D1F2B;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.paint-modal__title {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.paint-modal__x {
+  width: 24px;
+  height: 24px;
+  background: #FFEAF2;
+  border: 2px outset #F4A3BF;
+  border-radius: 0;
+  color: #3D1F2B;
+  font-family: Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  line-height: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.paint-modal__x:active {
+  border-style: inset;
+}
+
+.paint-modal__canvas {
+  background: #FFFDFE;
+  padding: 1.8rem 1rem 1.4rem;
+  min-height: 360px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: center;
+  overflow-y: auto;
+  cursor: pointer;
+}
+
+.paint-modal__canvas[data-step="2"] {
+  cursor: default;
+}
+
+.paint-modal__phrase {
+  margin: 0;
+  font-family: "Comic Sans MS", "Chalkboard SE", Arial, sans-serif;
+  font-size: clamp(1.32rem, 3.8vw, 1.78rem);
+  font-weight: 400;
+  color: #1F1217;
+  line-height: 1.25;
+}
+
+.paint-modal__step1 {
+  flex: 1;
+  width: 100%;
+  min-height: 230px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0.6rem;
+}
+
+.paint-modal__step2 {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.35rem;
+}
+
+.paint-gag-wrap {
+  width: 100%;
+  max-width: 540px;
+}
+
+.paint-gag-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.paint-gag-mobile-label {
+  display: none;
+  margin: 0.25rem 0 0;
+  font-family: "Comic Sans MS", "Chalkboard SE", Arial, sans-serif;
+  font-size: 1.15rem;
+  color: #2B1A20;
+}
+
+.paint-modal__footer {
+  margin-top: 0.75rem;
+  display: flex;
+  gap: 0.6rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.paint-btn {
+  padding: 0.42rem 0.95rem;
+  min-height: 36px;
+  background: #FFF0F5;
+  border: 2px outset #E882A8;
+  border-radius: 0;
+  color: #2B1A20;
+  font-family: "Comic Sans MS", "Chalkboard SE", Arial, sans-serif;
+  font-size: 0.9rem;
+}
+
+.paint-btn--pink {
+  background: #FFD4E5;
+}
+
+.paint-btn:active {
+  border-style: inset;
+}
+
+@media (max-width: 480px) {
+  .paint-modal__canvas {
+    min-height: 310px;
+    padding: 1.25rem 0.65rem 1rem;
+  }
+  .paint-modal__step1 {
+    min-height: 195px;
+  }
+  .paint-gag-svg text {
+    display: none;
+  }
+  .paint-gag-mobile-label {
+    display: block;
+  }
+}
+
+
+/* ---- RECOMPENSA NAVIDAD EN MINIATURA & MENSAJE FINAL ÚLTIMO REGALO ---- */
+.p23-reward-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  min-height: 220px;
+}
+
+.p23-pending {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.p23-pending__text {
+  font-size: 0.92rem;
+  color: var(--color-ink-muted);
+  max-width: 240px;
+}
+
+.p23-prog-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  margin-top: 0.25rem;
+}
+
+.p23-prog-dot {
+  font-size: 1.15rem;
+  color: var(--pink-line);
+  transition: transform 220ms var(--ease-cute), color 220ms ease;
+}
+
+.p23-prog-dot.is-lit {
+  color: var(--pink-berry);
+  transform: scale(1.18);
+}
+
+.p23-complete {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.p23-complete.is-pop {
+  animation: cuteFadeIn 340ms var(--ease-cute) both;
+}
+
+.p23-reward-figure {
+  margin: 0;
+  width: 100%;
+  background: var(--pink-milk);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: 12px;
+  padding: 0.45rem;
+  box-shadow: var(--shadow-polaroid);
+  cursor: zoom-in;
+}
+
+.p23-reward-img {
+  width: 100%;
+  max-height: 280px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+
+.p24-final-msg {
+  margin: 0.9rem auto 0;
+  max-width: 440px;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.8vw, 1.38rem);
+  font-weight: 700;
+  line-height: 1.45;
+  color: var(--color-ink);
+  text-shadow: 0 2px 0 var(--pink-sakura);
+}
+
+
+/* Retoques móviles adicionales para pantallas angostas */
+@media (max-width: 600px) {
+  .p06-list {
+    grid-template-columns: 1fr;
+  }
+  .p12-layout,
+  .p14-layout,
+  .p16-layout,
+  .p19-spread,
+  .p23-layout {
+    grid-template-columns: 1fr;
+  }
+  .p09-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,14 @@
+CÓMO AGREGAR AUDIOS LOCALES A LA PÁGINA 16 (OPCIONAL)
+=====================================================
+
+1. Guarda tus archivos .mp3 en esta misma carpeta (assets/audio/), por ejemplo:
+     cancion-01.mp3
+     cancion-02.mp3
+     cancion-03.mp3
+     cancion-04.mp3
+
+2. Abre js/config.js, busca "page16:" y rellena el campo audioSrc de cada canción:
+     audioSrc: './assets/audio/cancion-01.mp3',
+
+3. Guarda y recarga el navegador. Automáticamente aparecerá el reproductor de audio
+   debajo de la portada al elegir cada canción, y se pausará solo al salir de la página 16.

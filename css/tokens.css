@@ -1,0 +1,59 @@
+/* ==========================================================================
+   PINK MEMORIES — TOKENS KAWAII ANIME PASTEL
+   Conserva los 7 códigos oficiales + tonos leche de fresa / sakura limpios.
+   ========================================================================== */
+
+:root {
+  /* Paleta oficial requerida */
+  --color-bg: #F8EEF0;          /* Rosa empolvado */
+  --color-surface: #EBCFD5;     /* Rosa pastel */
+  --color-detail: #D9AEB8;      /* Rosa antiguo */
+  --color-accent: #A97983;      /* Rosa apagado */
+  --color-ink: #665157;         /* Marrón rosado (lineart & texto) */
+  --color-paper: #FFFCFC;       /* Blanco cálido */
+  --color-lavender: #EAE3EC;    /* Lavanda tenue */
+
+  /* Brillo kawaii anime (leche de fresa / sakura / encaje) */
+  --pink-milk: #FFF5F8;
+  --pink-sakura: #FFDCE8;
+  --pink-candy: #F9B8CE;
+  --pink-ribbon: #F4A3BF;
+  --pink-berry: #C97D96;
+  --pink-line: #E7B2C3;
+  --pink-night: #3F2C3C;
+  --pink-night-glow: #583E53;
+
+  --color-ink-muted: rgba(102, 81, 87, 0.78);
+  --color-ink-soft: rgba(102, 81, 87, 0.54);
+
+  /* Tipografías kawaii anime + manuscrita + pixel */
+  --font-display: 'M PLUS Rounded 1c', 'Nunito', 'Hiragino Maru Gothic ProN', sans-serif;
+  --font-sans: 'Nunito', 'M PLUS Rounded 1c', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-hand: 'Patrick Hand', 'Caveat', cursive;
+  --font-pixel: 'Silkscreen', ui-monospace, monospace;
+
+  /* Tamaños */
+  --text-xs: 0.78rem;
+  --text-sm: 0.88rem;
+  --text-base: 0.96rem;
+  --text-lg: clamp(1.22rem, 2.2vw, 1.48rem);
+  --text-xl: clamp(1.48rem, 3vw, 1.95rem);
+  --text-hero: clamp(1.85rem, 4vw, 2.55rem);
+
+  /* Radios suaves estilo papelería japonesa */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Sombras pastel tipo sticker/ventana japonesa */
+  --shadow-window: 0 12px 34px rgba(196, 128, 152, 0.18), 0 0 0 5px rgba(255, 252, 252, 0.85);
+  --shadow-card: 0 4px 0 rgba(244, 184, 206, 0.55), 0 8px 18px rgba(169, 121, 131, 0.08);
+  --shadow-btn: 0 3px 0 rgba(217, 152, 174, 0.72);
+  --shadow-polaroid: 3px 4px 0 rgba(242, 189, 208, 0.65), 0 8px 18px rgba(102, 81, 87, 0.08);
+
+  /* Transiciones suaves (380-460ms) */
+  --ease-cute: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-page: 420ms;
+}

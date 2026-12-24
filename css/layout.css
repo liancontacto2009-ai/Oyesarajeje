@@ -1,0 +1,844 @@
+/* ==========================================================================
+   LAYOUT DUAL: VENTANA KAWAII EN PC + EXPERIENCIA TÁCTIL FLUIDA EN CELULAR
+   ========================================================================== */
+
+.kawaii-desktop {
+  position: relative;
+  z-index: 1;
+  min-height: 100dvh;
+  padding: clamp(0.85rem, 2.6vw, 2.2rem) clamp(0.65rem, 2.2vw, 1.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.diary-window {
+  position: relative;
+  width: 100%;
+  max-width: 980px;
+  background-color: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-window);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.diary-window__lace-top,
+.diary-window__lace-bottom {
+  width: 100%;
+  height: 22px;
+  object-fit: cover;
+  pointer-events: none;
+  user-select: none;
+  opacity: 0.92;
+  background-color: var(--pink-milk);
+  flex-shrink: 0;
+}
+.diary-window__lace-top { object-position: top center; }
+.diary-window__lace-bottom { object-position: bottom center; }
+
+/* Barra superior estilo ventanita pastel */
+.window-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  padding: 0.55rem 1rem;
+  background-color: var(--pink-sakura);
+  background-image: radial-gradient(rgba(255, 252, 252, 0.78) 1.5px, transparent 1.7px);
+  background-size: 11px 11px;
+  border-top: 1.5px dashed rgba(255, 252, 252, 0.9);
+  border-bottom: 2px solid var(--pink-ribbon);
+  flex-shrink: 0;
+}
+
+.window-bar__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.22rem 0.7rem;
+  min-height: 36px;
+  background: rgba(255, 252, 252, 0.86);
+  border: 1.5px solid var(--pink-ribbon);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  white-space: nowrap;
+  transition: transform var(--duration-fast) var(--ease-cute);
+}
+@media (hover: hover) {
+  .window-bar__brand:hover { transform: translateY(-1px); }
+}
+.window-bar__bow, .window-bar__heart { color: var(--pink-berry); }
+
+.window-bar__progress {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  flex: 1;
+  max-width: 250px;
+  min-width: 0;
+}
+
+.kawaii-meter {
+  flex: 1;
+  height: 11px;
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-ribbon);
+  border-radius: var(--radius-pill);
+  padding: 2px;
+  overflow: hidden;
+}
+
+.kawaii-meter__fill {
+  display: block;
+  height: 100%;
+  width: 4%;
+  border-radius: var(--radius-pill);
+  background-color: var(--pink-ribbon);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 252, 252, 0.45) 0 4px,
+    transparent 4px 8px
+  );
+  transition: width var(--duration-page) var(--ease-cute);
+}
+
+.window-bar__controls {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  flex-shrink: 0;
+}
+
+.win-dot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-ribbon);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--pink-berry);
+  line-height: 1;
+}
+.win-dot--close { background: var(--pink-milk); }
+
+.win-btn--menu {
+  display: none;
+  padding: 0.25rem 0.78rem;
+  min-height: 36px;
+  border-radius: var(--radius-pill);
+  background: var(--color-paper);
+  border: 1.6px solid var(--pink-ribbon);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  box-shadow: 0 2px 0 rgba(217, 152, 174, 0.55);
+}
+
+/* Cuerpo 2 columnas en PC (Sidebar shrine japonesa + Hoja de diario) */
+.diary-body {
+  display: grid;
+  grid-template-columns: 232px minmax(0, 1fr);
+  min-height: 610px;
+}
+
+/* Barra lateral kawaii (PC) */
+.diary-sidebar {
+  background-color: var(--pink-milk);
+  border-right: 2px dashed var(--pink-line);
+  padding: 1rem 0.88rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.shrine-card {
+  background: var(--color-paper);
+  border: 1.5px solid var(--pink-line);
+  border-radius: var(--radius-md);
+  padding: 0.85rem 0.65rem 0.65rem;
+  text-align: center;
+  box-shadow: 0 3px 0 rgba(244, 184, 206, 0.45);
+}
+
+.shrine-card__avatar-wrap {
+  position: relative;
+  width: 112px;
+  height: 118px;
+  margin: 0 auto 0.4rem;
+}
+
+.shrine-card__avatar {
+  position: absolute;
+  top: 13%;
+  left: 15.5%;
+  width: 69%;
+  height: 73%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.shrine-card__wreath {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.shrine-card__bow {
+  position: absolute;
+  top: -10px;
+  right: -6px;
+  width: 44px;
+  pointer-events: none;
+}
+
+.shrine-card__name {
+  font-family: var(--font-display);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+
+.shrine-card__chapter {
+  font-family: var(--font-hand);
+  font-size: 1.02rem;
+  color: var(--pink-berry);
+  margin-top: 0.1rem;
+}
+
+.shrine-card__divider {
+  width: 124px;
+  margin: 0.45rem auto 0;
+  opacity: 0.9;
+}
+
+/* Índice de capítulos */
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  flex: 1;
+}
+
+.chap-box {
+  background: rgba(255, 252, 252, 0.82);
+  border: 1.5px solid var(--pink-line);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.chap-box.is-open {
+  background: var(--color-paper);
+  border-color: var(--pink-ribbon);
+}
+
+.chap-box__btn {
+  width: 100%;
+  padding: 0.48rem 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  text-align: left;
+  background: transparent;
+}
+.chap-box.is-open .chap-box__btn { background: var(--pink-sakura); }
+
+.chap-box__list {
+  list-style: none;
+  margin: 0;
+  padding: 0.3rem 0.35rem 0.45rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.16rem;
+}
+.chap-box:not(.is-open) .chap-box__list { display: none; }
+
+.page-pill-link {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.34rem 0.5rem;
+  min-height: 32px;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 0.8rem;
+  color: var(--color-ink);
+  transition: background-color var(--duration-fast) ease;
+}
+@media (hover: hover) {
+  .page-pill-link:hover { background-color: var(--pink-milk); }
+}
+.page-pill-link.is-active {
+  background-color: var(--pink-sakura);
+  font-weight: 700;
+}
+.page-pill-link__num {
+  font-family: var(--font-pixel);
+  font-size: 0.58rem;
+  color: var(--pink-berry);
+  min-width: 1.3rem;
+}
+
+.sidebar-sticker {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  padding-top: 0.35rem;
+}
+.sidebar-sticker img { width: 112px; opacity: 0.92; }
+
+.pc-keys-hint {
+  font-family: var(--font-pixel);
+  font-size: 0.54rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.15rem;
+}
+
+/* Columna principal de contenido */
+.diary-content-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background-color: var(--color-paper);
+  background-image: radial-gradient(rgba(231, 178, 195, 0.38) 1px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+.diary-stage {
+  flex: 1;
+  padding: clamp(1.35rem, 3vw, 2.2rem) clamp(1.1rem, 3.2vw, 2.35rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  outline: none;
+  touch-action: pan-y;
+}
+
+.page-viewport {
+  width: 100%;
+  will-change: opacity, transform;
+}
+
+.page-enter { animation: cuteFadeIn var(--duration-page) var(--ease-cute) both; }
+.page-enter--back { animation: cuteFadeBack var(--duration-page) var(--ease-cute) both; }
+.page-leave {
+  opacity: 0;
+  transform: translateY(-5px);
+  transition: opacity 180ms ease, transform 180ms ease;
+}
+
+@keyframes cuteFadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes cuteFadeBack {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Paginador integrado */
+.diary-pager {
+  border-top: 2px dashed var(--pink-line);
+  background: rgba(255, 245, 248, 0.92);
+  padding: 0.72rem clamp(0.85rem, 2.5vw, 1.5rem);
+  flex-shrink: 0;
+}
+
+.pager-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.pager-folio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.pager-folio__hearts { width: 118px; opacity: 0.9; }
+
+.kawaii-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.42rem;
+  padding: 0.5rem 1.1rem;
+  min-height: 42px;
+  border-radius: var(--radius-pill);
+  background: var(--color-paper);
+  border: 1.8px solid var(--pink-ribbon);
+  box-shadow: var(--shadow-btn);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  transition: transform 180ms var(--ease-cute), background-color 180ms ease;
+}
+.kawaii-nav-btn--next { background: var(--pink-sakura); }
+@media (hover: hover) {
+  .kawaii-nav-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    background: var(--pink-candy);
+    color: var(--color-paper);
+  }
+}
+.kawaii-nav-btn:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+.kawaii-nav-btn:disabled {
+  opacity: 0.42;
+  box-shadow: none;
+  cursor: default;
+}
+
+/* ==========================================================================
+   HOJA INFERIOR (BOTTOM-SHEET) DE ÍNDICE PARA CELULAR Y TABLET
+   ========================================================================== */
+
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  background: rgba(102, 81, 87, 0.36);
+  backdrop-filter: blur(3px);
+  opacity: 0;
+  transition: opacity 280ms ease;
+}
+.sheet-backdrop.is-open { opacity: 1; }
+.sheet-backdrop[hidden] { display: none; }
+
+.mobile-sheet {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 550;
+  max-height: 82dvh;
+  background: var(--pink-milk);
+  border-top: 2.5px solid var(--pink-ribbon);
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -10px 34px rgba(102, 81, 87, 0.18);
+  display: flex;
+  flex-direction: column;
+  transform: translateY(100%);
+  transition: transform 340ms var(--ease-cute);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.mobile-sheet.is-open { transform: translateY(0); }
+.mobile-sheet[hidden] { display: none; }
+
+.mobile-sheet__handle {
+  width: 44px;
+  height: 5px;
+  border-radius: 99px;
+  background: var(--pink-ribbon);
+  opacity: 0.6;
+  margin: 0.55rem auto 0.25rem;
+  flex-shrink: 0;
+}
+
+.mobile-sheet__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.45rem 1rem 0.75rem;
+  border-bottom: 1.5px dashed var(--pink-line);
+  flex-shrink: 0;
+}
+
+.mobile-sheet__mini-shrine {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.mobile-sheet__avatar-wrap {
+  position: relative;
+  width: 52px;
+  height: 54px;
+  flex-shrink: 0;
+}
+.mobile-sheet__avatar {
+  position: absolute;
+  top: 13%;
+  left: 15.5%;
+  width: 69%;
+  height: 73%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.mobile-sheet__wreath {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.mobile-sheet__title {
+  font-family: var(--font-display);
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-ink);
+}
+.mobile-sheet__sub {
+  font-family: var(--font-hand);
+  font-size: 1rem;
+  color: var(--pink-berry);
+}
+.mobile-sheet__close {
+  width: 36px;
+  height: 36px;
+  font-size: 1.05rem;
+}
+
+.mobile-sheet__body {
+  flex: 1;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 0.85rem 1rem 0.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.65rem;
+}
+
+.mobile-sheet__body .page-pill-link {
+  min-height: 40px;
+  padding: 0.45rem 0.6rem;
+  font-size: 0.86rem;
+}
+
+.mobile-sheet__tip {
+  text-align: center;
+  font-family: var(--font-hand);
+  font-size: 0.98rem;
+  color: var(--pink-berry);
+  padding: 0.45rem 1rem 0.7rem;
+  border-top: 1.5px dashed var(--pink-line);
+  flex-shrink: 0;
+}
+
+/* Lightbox kawaii */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: max(0.85rem, env(safe-area-inset-top)) 0.85rem max(0.85rem, env(safe-area-inset-bottom));
+}
+.lightbox[hidden] { display: none; }
+
+.lightbox__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(102, 81, 87, 0.52);
+  backdrop-filter: blur(4px);
+}
+
+.lightbox__frame {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  max-width: min(680px, 94vw);
+  max-height: 88dvh;
+  background: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-window);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lightbox__bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.45rem 0.75rem;
+  background: var(--pink-sakura);
+  border-bottom: 1.5px solid var(--pink-ribbon);
+}
+
+.lightbox__img {
+  max-height: 68dvh;
+  width: auto;
+  object-fit: contain;
+  padding: 0.65rem;
+}
+
+.lightbox__caption {
+  padding: 0 1rem 0.85rem;
+  font-family: var(--font-hand);
+  font-size: 1.22rem;
+  color: var(--color-ink);
+  text-align: center;
+}
+
+/* ==========================================================================
+   PANTALLAS GRANDES / PC AMPLIO (>= 1240px)
+   ========================================================================== */
+@media (min-width: 1240px) {
+  .diary-window {
+    max-width: 1040px;
+  }
+  .diary-body {
+    grid-template-columns: 248px minmax(0, 1fr);
+    min-height: 640px;
+  }
+}
+
+/* ==========================================================================
+   TABLETS Y CELULARES (<= 860px) — BARRA SUPERIOR + DOCK INFERIOR FIJO
+   ========================================================================== */
+@media (max-width: 860px) {
+  .kawaii-desktop {
+    padding: 0;
+    align-items: stretch;
+  }
+
+  .diary-window {
+    max-width: none;
+    min-height: 100dvh;
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    border-top: none;
+    border-bottom: none;
+    box-shadow: none;
+    overflow: visible;
+    background: transparent;
+  }
+
+  .diary-window__lace-top {
+    height: 16px;
+  }
+
+  .diary-window__lace-bottom {
+    display: none;
+  }
+
+  .window-bar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    padding-top: calc(0.48rem + env(safe-area-inset-top));
+    padding-inline: 0.75rem;
+    box-shadow: 0 4px 12px rgba(201, 125, 150, 0.14);
+  }
+
+  .diary-body {
+    grid-template-columns: 1fr;
+    min-height: 0;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .diary-sidebar { display: none; }
+
+  .diary-content-col {
+    flex: 1;
+    margin: 0.65rem 0.65rem 0;
+    border: 2px solid var(--pink-ribbon);
+    border-radius: var(--radius-md);
+    box-shadow: 0 6px 20px rgba(196, 128, 152, 0.14);
+    overflow: hidden;
+  }
+
+  .diary-stage {
+    padding: 1.2rem 1rem 1.4rem;
+    justify-content: flex-start;
+  }
+
+  /* Barra inferior fija cómoda para el pulgar */
+  .diary-pager {
+    position: sticky;
+    bottom: 0;
+    z-index: 50;
+    margin-top: auto;
+    border-top: 2px solid var(--pink-ribbon);
+    background: rgba(255, 245, 248, 0.96);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 0.58rem 0.75rem calc(0.58rem + env(safe-area-inset-bottom));
+  }
+
+  .win-btn--menu {
+    display: inline-flex;
+    align-items: center;
+  }
+
+  .win-dot:not(.mobile-sheet__close):not([data-close-lightbox]) {
+    display: none;
+  }
+
+  .window-bar__progress { max-width: 150px; }
+  .pager-folio__hearts { display: none; }
+}
+
+/* Celulares pequeños (<= 460px) */
+@media (max-width: 460px) {
+  .window-bar {
+    gap: 0.45rem;
+    padding-inline: 0.55rem;
+  }
+  .window-bar__brand {
+    padding: 0.2rem 0.55rem;
+    font-size: 0.76rem;
+  }
+  .window-bar__title {
+    max-width: 122px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .kawaii-meter { display: none; }
+  .window-bar__progress {
+    flex: 0 0 auto;
+  }
+  .diary-content-col {
+    margin: 0.5rem 0.45rem 0;
+    border-radius: 14px;
+  }
+  .diary-stage {
+    padding: 1rem 0.85rem 1.25rem;
+  }
+  .kawaii-nav-btn {
+    padding: 0.48rem 0.88rem;
+    min-height: 44px;
+    font-size: 0.82rem;
+  }
+}
+
+/* Celular en horizontal (landscape) */
+@media (max-height: 500px) and (orientation: landscape) {
+  .window-bar { padding-block: 0.35rem; }
+  .diary-pager { padding-block: 0.4rem; }
+  .diary-stage { padding-block: 0.85rem; }
+}
+
+
+/* ==========================================================================
+   BOTÓN FLOTANTE DE MÚSICA (ESQUINA INFERIOR DERECHA)
+   ========================================================================== */
+.bgm-fab {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 75;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-paper);
+  border: 2px solid var(--pink-ribbon);
+  color: var(--color-ink);
+  box-shadow: 0 4px 0 rgba(217, 152, 174, 0.55), 0 6px 16px rgba(196, 128, 152, 0.2);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+  transition: transform 180ms var(--ease-cute), background-color 180ms ease;
+}
+
+@media (hover: hover) {
+  .bgm-fab:hover {
+    background: var(--pink-milk);
+    transform: translateY(-2px) scale(1.04);
+  }
+}
+
+.bgm-fab:active {
+  transform: scale(0.94);
+}
+
+.bgm-fab__icon {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+
+.bgm-fab__slash {
+  stroke: #D64571;
+  stroke-width: 2.5;
+  stroke-dasharray: 28;
+  stroke-dashoffset: 28;
+  opacity: 0;
+  transition: stroke-dashoffset 220ms ease, opacity 180ms ease;
+}
+
+.bgm-fab__wave {
+  transition: opacity 180ms ease;
+}
+
+.bgm-fab.is-muted {
+  background: var(--pink-milk);
+  color: var(--color-ink-muted);
+}
+
+.bgm-fab.is-muted .bgm-fab__wave {
+  opacity: 0.22;
+}
+
+.bgm-fab.is-muted .bgm-fab__slash {
+  stroke-dashoffset: 0;
+  opacity: 1;
+}
+
+/* ==========================================================================
+   RETOQUES FINALES PARA CELULAR (SIN DESBORDES NI SOLAPAMIENTOS)
+   ========================================================================== */
+html, body {
+  overflow-x: clip;
+}
+
+@media (max-width: 860px) {
+  .bgm-fab {
+    right: 14px;
+    bottom: calc(74px + env(safe-area-inset-bottom));
+    width: 44px;
+    height: 44px;
+  }
+  .diary-stage {
+    padding-bottom: 3.6rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .bgm-fab {
+    right: 10px;
+    bottom: calc(70px + env(safe-area-inset-bottom));
+    width: 42px;
+    height: 42px;
+  }
+  .bgm-fab__icon {
+    width: 20px;
+    height: 20px;
+  }
+}

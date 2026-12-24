@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Oye Sara - Un pequeño diario digital personalizado para celular y PC." />
+  <meta name="theme-color" content="#FFDCE8" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>୨୧ Oye Sara</title>
+
+  <!-- Tipografías kawaii redondeadas japonesas, manuscritas y pixel retro -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=M+PLUS+Rounded+1c:wght@400;500;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,400&family=Patrick+Hand&family=Silkscreen&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Estilos modulares -->
+  <link rel="stylesheet" href="./css/tokens.css?v28" />
+  <link rel="stylesheet" href="./css/base.css?v28" />
+  <link rel="stylesheet" href="./css/layout.css?v28" />
+  <link rel="stylesheet" href="./css/components.css?v28" />
+  <link rel="stylesheet" href="./css/pages.css?v28" />
+</head>
+<body>
+  <a class="skip-link" href="#page-stage">Saltar al contenido</a>
+
+  <!-- Clip-path SVG responsive (0..1) para el marco corazón con lazo en cualquier tamaño de pantalla -->
+  <svg width="0" height="0" style="position:absolute;pointer-events:none;" aria-hidden="true">
+    <defs>
+      <clipPath id="kawaii-heart-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0.50,0.92 C 0.16,0.70 0.04,0.48 0.06,0.28 C 0.08,0.10 0.24,0.04 0.37,0.11 C 0.44,0.15 0.48,0.21 0.50,0.26 C 0.52,0.21 0.56,0.15 0.63,0.11 C 0.76,0.04 0.92,0.10 0.94,0.28 C 0.96,0.48 0.84,0.70 0.50,0.92 Z" />
+      </clipPath>
+    </defs>
+  </svg>
+
+  <!-- Fondo fijo compatible con iOS/Android y PC -->
+  <div class="gingham-bg" aria-hidden="true"></div>
+
+  <!-- Marco exterior de la ventana-diario kawaii -->
+  <div class="kawaii-desktop" id="app">
+    <div class="diary-window">
+      <!-- Encaje superior real del pack -->
+      <img class="diary-window__lace-top" src="./assets/kawaii/lace-top.webp" alt="" aria-hidden="true" />
+
+      <!-- Barra superior estilo ventanita pastel japonesa -->
+      <header class="window-bar" role="banner">
+        <button type="button" class="window-bar__brand" id="btn-home" aria-label="Ir a la portada de Oye Sara">
+          <span class="window-bar__bow" aria-hidden="true">୨୧</span>
+          <span class="window-bar__title">Oye Sara</span>
+        </button>
+
+        <div class="window-bar__progress" aria-label="Progreso del diario">
+          <div class="kawaii-meter" role="progressbar" aria-valuemin="1" aria-valuemax="21" aria-valuenow="1" id="progress-bar">
+            <span class="kawaii-meter__fill" id="progress-fill"></span>
+          </div>
+          <span class="pixel-badge" id="page-counter">01/21</span>
+        </div>
+
+        <div class="window-bar__controls">
+          <button
+            type="button"
+            class="win-btn win-btn--menu"
+            id="btn-menu"
+            aria-expanded="false"
+            aria-controls="mobile-sheet"
+            aria-label="Abrir índice de páginas"
+            title="Índice de páginas"
+          >
+            <span>índice</span>
+          </button>
+          <span class="win-dot" aria-hidden="true">─</span>
+          <span class="win-dot" aria-hidden="true">□</span>
+          <span class="win-dot win-dot--close" aria-hidden="true">×</span>
+        </div>
+      </header>
+
+      <!-- Cuerpo interior: barra lateral japonesa (PC) + hoja de diario (PC y Celular) -->
+      <div class="diary-body">
+        <aside class="diary-sidebar" aria-label="Índice y portada del diario">
+          <div class="shrine-card">
+            <div class="shrine-card__avatar-wrap">
+              <img class="shrine-card__avatar" src="./assets/kawaii/anime-shrine-avatar.webp" alt="Ilustración pastel de Oye Sara" />
+              <img class="shrine-card__wreath" src="./assets/kawaii/frame-lace-circle.webp" alt="" aria-hidden="true" />
+              <picture class="shrine-card__bow" aria-hidden="true">
+                <source srcset="./assets/kawaii/bow-static.webp" media="(prefers-reduced-motion: reduce)" />
+                <img src="./assets/kawaii/bow-animated.gif" alt="" />
+              </picture>
+            </div>
+            <p class="shrine-card__name">୨୧ Oye Sara ୨୧</p>
+            <p class="shrine-card__chapter" id="header-chapter">capítulo I</p>
+            <img class="shrine-card__divider" src="./assets/kawaii/divider-mini-hearts.webp" alt="" aria-hidden="true" />
+          </div>
+
+          <nav class="sidebar-nav" id="sidebar-list" aria-label="Capítulos y páginas"></nav>
+
+          <div class="sidebar-sticker">
+            <img src="./assets/kawaii/divider-heart.webp" alt="" aria-hidden="true" />
+            <span class="hand-note hand-note--sm">hecho con cariño para ti tonta</span>
+          </div>
+        </aside>
+
+        <div class="diary-content-col">
+          <!-- Escenario de la página activa (con soporte de swipe táctil en celular) -->
+          <main class="diary-stage" id="page-stage" tabindex="-1" aria-live="polite">
+            <div class="page-viewport" id="page-viewport"></div>
+          </main>
+
+          <!-- Paginación kawaii: integrada en PC y barra inferior fija cómoda en celular -->
+          <footer class="diary-pager" role="contentinfo">
+            <nav class="pager-nav" aria-label="Navegación entre páginas">
+              <button type="button" class="kawaii-nav-btn" id="btn-prev" aria-label="Página anterior">
+                <span aria-hidden="true">«</span>
+                <span>anterior</span>
+              </button>
+
+              <div class="pager-folio">
+                <img class="pager-folio__hearts" src="./assets/kawaii/divider-heart.webp" alt="" aria-hidden="true" />
+                <span class="pixel-badge" id="footer-folio">PÁG. 01</span>
+              </div>
+
+              <button type="button" class="kawaii-nav-btn kawaii-nav-btn--next" id="btn-next" aria-label="Página siguiente">
+                <span>siguiente</span>
+                <span aria-hidden="true">»</span>
+              </button>
+            </nav>
+          </footer>
+        </div>
+      </div>
+
+      <!-- Encaje inferior real del pack -->
+      <img class="diary-window__lace-bottom" src="./assets/kawaii/lace-bottom.webp" alt="" aria-hidden="true" />
+    </div>
+  </div>
+
+  <!-- Hoja modal / Bottom-sheet de índice para celular y tablet -->
+  <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+  <aside
+    class="mobile-sheet"
+    id="mobile-sheet"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Índice del diario"
+    aria-hidden="true"
+    hidden
+  >
+    <div class="mobile-sheet__handle" aria-hidden="true"></div>
+    <div class="mobile-sheet__head">
+      <div class="mobile-sheet__mini-shrine">
+        <div class="mobile-sheet__avatar-wrap">
+          <img class="mobile-sheet__avatar" src="./assets/kawaii/anime-shrine-avatar.webp" alt="" />
+          <img class="mobile-sheet__wreath" src="./assets/kawaii/frame-lace-circle.webp" alt="" aria-hidden="true" />
+        </div>
+        <div>
+          <p class="mobile-sheet__title">୨୧ Oye Sara</p>
+          <p class="mobile-sheet__sub" id="mobile-chapter">capítulo I · 21 páginas</p>
+        </div>
+      </div>
+      <button type="button" class="win-dot win-dot--close mobile-sheet__close" id="btn-close-menu" aria-label="Cerrar índice">×</button>
+    </div>
+    <div class="mobile-sheet__body" id="mobile-index-list"></div>
+    <p class="mobile-sheet__tip">tip: desliza a los lados para pasar de página</p>
+  </aside>
+
+  <!-- Lightbox kawaii para fotografías -->
+  <div class="lightbox" id="photo-lightbox" role="dialog" aria-modal="true" aria-label="Vista ampliada de fotografía" hidden>
+    <div class="lightbox__backdrop" data-close-lightbox></div>
+    <figure class="lightbox__frame">
+      <div class="lightbox__bar">
+        <span class="pixel-badge">FOTO</span>
+        <button type="button" class="win-dot win-dot--close" data-close-lightbox aria-label="Cerrar vista ampliada">×</button>
+      </div>
+      <img class="lightbox__img" id="lightbox-img" src="" alt="" />
+      <figcaption class="lightbox__caption" id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <noscript>
+    <div class="noscript-notice">
+      Oye Sara necesita JavaScript activado y abrirse desde un servidor local (por ejemplo, <code>python3 -m http.server 8000</code>) para recorrer todas las páginas.
+    </div>
+  </noscript>
+
+    <!-- Botón flotante de música de fondo (esquina inferior derecha) -->
+  <button
+    type="button"
+    class="bgm-fab"
+    id="btn-bgm"
+    aria-label="Silenciar música de fondo"
+    aria-pressed="false"
+    title="Silenciar música"
+  >
+    <svg class="bgm-fab__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" fill-opacity="0.16"></polygon>
+      <path class="bgm-fab__wave" d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+      <path class="bgm-fab__wave" d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+      <line class="bgm-fab__slash" x1="3" y1="3" x2="21" y2="21"></line>
+    </svg>
+  </button>
+
+  <script type="module" src="./js/app.js?v28"></script>
+</body>
+</html>

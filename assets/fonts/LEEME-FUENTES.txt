@@ -1,0 +1,2 @@
+Por defecto se cargan M PLUS Rounded 1c, Nunito, Patrick Hand y Silkscreen desde Google Fonts.
+Si deseas uso 100 % offline, coloca los .woff2 aquí y agrega @font-face en css/base.css.

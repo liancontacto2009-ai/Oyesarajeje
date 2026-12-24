@@ -1,0 +1,10 @@
+CARPETA DE IMÁGENES PERSONALES — PINK MEMORIES
+==============================================
+
+YA INTEGRADOS ✓:
+- Dibujo original del conejito: assets/images/conejito-original.png
+- Página 05 (Álbum):            album-01.webp .. album-04.webp
+- Página 07 (Recuerdos):        recuerdo-01.webp, recuerdo-02.webp, recuerdo-03a.webp, recuerdo-03b.webp
+- Página 12 (Ruleta):           ruleta-01.webp .. ruleta-05.webp
+- Página 13 (Rompecabezas):     rompecabezas.webp
+- Página 18 (Navidad):          navidad-premio.webp
